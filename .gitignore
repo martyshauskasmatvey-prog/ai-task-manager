@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+node_modules/
+dist/
+.vite/
+.DS_Store
+.idea/
+.vscode/
