@@ -17,6 +17,10 @@
 
 ## Запуск
 
+**Windows (одной командой):** `start-dev.cmd` (поднимет API + Web).
+
+**Вручную:**
+
 ```bash
 # Backend
 cd backend
