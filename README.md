@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/martyshauskasmatvey-prog/ai-task-manager/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
+
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
@@ -14,6 +15,10 @@
 - 📋 Канбан по статусам: `todo / in_progress / done` с фильтрами и счётчиками.
 - ✅ Чекбоксы подзадач с прогрессом выполнения.
 - 💾 **SQLite** хранилище, `/api/stats` для дашборда.
+
+## Скриншот
+
+![AI Task Manager — задачи с AI-разбором и подзадачами](docs/screenshot.png)
 
 ## Запуск
 
